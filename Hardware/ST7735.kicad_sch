@@ -2216,7 +2216,7 @@
 			(uuid "2366212b-0b52-4119-b2cb-fb93fb74651b")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "R65")
 					(unit 1)
@@ -2294,7 +2294,7 @@
 			(uuid "c92acdc9-6807-474d-b7e5-dd4650c0cd16")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "#PWR0135")
 					(unit 1)
@@ -2562,7 +2562,7 @@
 			(uuid "878971f2-ef30-4d4f-92c0-886a0fb95297")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "R67")
 					(unit 1)
@@ -2640,7 +2640,7 @@
 			(uuid "dbb98bcf-d9ed-4ba7-b75a-2c49258994fd")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "#PWR0130")
 					(unit 1)
@@ -2906,7 +2906,7 @@
 			(uuid "c7dc5fe5-73d7-4f9e-83ba-6b55116f7d25")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "R63")
 					(unit 1)
@@ -2994,7 +2994,7 @@
 			(uuid "125a8659-52ae-483e-87d9-28e145e9bfc4")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "LCD2")
 					(unit 1)
@@ -3261,7 +3261,7 @@
 			(uuid "d3a8ccfe-2c15-457c-b473-21c425978212")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "R66")
 					(unit 1)
@@ -3337,7 +3337,7 @@
 			)
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "LCD4")
 					(unit 1)
@@ -3413,7 +3413,7 @@
 			)
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "LCD1")
 					(unit 1)
@@ -3491,7 +3491,7 @@
 			(uuid "c66cdff3-57dd-4bba-ab32-7fe50c2fbea1")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "#PWR0102")
 					(unit 1)
@@ -3757,7 +3757,7 @@
 			(uuid "2cb00f81-3f55-49f2-8a04-b8e9c28c61b7")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "R64")
 					(unit 1)
@@ -3857,7 +3857,7 @@
 			(uuid "a90965fb-1837-41f8-898e-3830a2716abe")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/2abff612-a45c-490b-b2b7-2fd1e9ba5953"
 					(reference "LCD3")
 					(unit 1)

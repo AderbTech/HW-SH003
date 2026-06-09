@@ -817,7 +817,7 @@
 			(uuid "b1c7f16c-be4c-45ec-b60b-f1dab37865df")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/27e34237-922c-45c1-9fa0-0f37c492ad8a"
 					(reference "#PWR04")
 					(unit 1)
@@ -935,7 +935,7 @@
 			(uuid "a86226a9-ff84-4b13-b328-1025ae113c1b")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/27e34237-922c-45c1-9fa0-0f37c492ad8a"
 					(reference "J2")
 					(unit 1)
@@ -1013,7 +1013,7 @@
 			(uuid "de0a5b63-9d52-4037-8094-476da13b952c")
 		)
 		(instances
-			(project "SDP006"
+			(project "SH003"
 				(path "/f34b2536-55b5-49c9-ba16-0501aafd3871/27e34237-922c-45c1-9fa0-0f37c492ad8a"
 					(reference "#PWR02")
 					(unit 1)

@@ -493,7 +493,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "SDP006.kicad_pro",
+    "filename": "SH003.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -676,8 +676,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "SDP006.kicad_sch",
-        "name": "SDP006",
+        "filename": "SH003.kicad_sch",
+        "name": "SH003",
         "uuid": "f34b2536-55b5-49c9-ba16-0501aafd3871"
       }
     ],
@@ -687,7 +687,7 @@
   "sheets": [
     [
       "f34b2536-55b5-49c9-ba16-0501aafd3871",
-      "SDP006"
+      "SH003"
     ],
     [
       "e4e3a617-f2c7-4c79-8d74-eceaa18d7824",
@@ -696,10 +696,6 @@
     [
       "e55653f0-84df-4d57-ae21-33629c275410",
       "STM32"
-    ],
-    [
-      "b422d485-cadf-43fd-888a-1e1cdce1c124",
-      "KEYPAD"
     ],
     [
       "27e34237-922c-45c1-9fa0-0f37c492ad8a",
@@ -740,14 +736,6 @@
     [
       "c46ec42e-82c6-4c69-b2c4-0e815b4330fa",
       "PWR_5V0"
-    ],
-    [
-      "7f3d6da5-d2ad-4c33-a370-6aef0ae947cc",
-      "AW21024"
-    ],
-    [
-      "089b2625-71de-4844-93fc-e890bc946030",
-      "LED_ZONE"
     ]
   ],
   "text_variables": {},
